@@ -19,7 +19,7 @@ _Another way looking at it, qvm-remove is a method to remove everyday VM's, whil
 ***
 
 ### Standalone VM's
-These are a bit more tricky, because they can both be a product, and they can alse be an RPM package install. The kind of Standalone VM's which are installed through RPM packages, follow a similar logic as to the 'dnf remove' logic. But other standalone VM's, which was installed manually, for example through an image- or iso-file, will follow the product removal logic up above. If being new to Linux, this might confuse you a bit, please read again or ask the community if you're in doubt.
+These are a bit more tricky, as they can both be a product, and they can also be an RPM package install. The kind of Standalone VM's which are installed through RPM packages, follow a similar logic as to the 'dnf remove' logic. But other standalone VM's, which was installed manually, for example through an image- or iso-file, will follow the product removal logic up above. If being new to Linux, this might confuse you a bit, please read again or ask the community if you're in doubt.
 
 ***
 
