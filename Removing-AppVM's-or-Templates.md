@@ -23,8 +23,15 @@ These are a bit more tricky, because they can both be a product, and they can al
 
 ***
 
+### Untying templates before removal
+Irregardless of which removal method is needed, templates can only be removed if they are no longer serving any function in Qubes. By untying any AppVM's or services to the template, the template is automatically a free "block" which you can then follow up and remove with above steps, for the type of removal accordingly. Using the "qvm-ls" command in your dom0 terminal will give you an overview where all templates are tied down (expand window so you can see the table fully). Go into each AppVM's VM GUI Settings to change the old template to the new template, so that it's no longer tied to the old template you want to remove. Furthermore, check if the old template is listed in the global settings. Type "Qubes-Global-Settings" in your dom0 terminal to get the GUI Window to popup. If the old template is listed, change it to the new template. **IMPORTANT:** While not always an issue, make sure your new template actually "works" before you delete the old one. For example, check if your internet connection still works. Check any important AppVM's, etc. Now that you untied it completely from Qubes, and you made sure the new template servers as it should, you can then proceed to the removal procedure, whichever removal method is required for said template. If you're unsure which method to use, then read the removal method headlines up above, or ask in the Qubes community.
+
+***
+
 ### Knowing the difference of removal procedure matters
 There may one day arrive an update that does not allow to use qvm-remove on RPM installed packaged VM's, but for now if mixing them up, it can lead to some messy results that can be tricky to troubleshoot. So by all means, don't mix them up. 
+
+***
 
 ### Think carefully before you do something you don't know what does
 Please think twice before you do any of this by simply following what I'm saying blindly. Knowing what you're doing before doing it, is important. Don't just do it blindly. Try better grasp how these two removal methods are different, so you don't use the wrong method by mistake.
